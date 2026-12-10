@@ -1,0 +1,19 @@
+#pragma once
+const char* shader_MetalReLU6_metal();
+const char* shader_MetalROIAlign_metal();
+const char* shader_MetalConvolutionDepthwise_metal();
+const char* shader_MetalConvolutionActivation_metal();
+const char* shader_MetalConvolution_metal();
+const char* shader_MetalSoftmax_metal();
+const char* shader_MetalLayerNorm_metal();
+const char* shader_MetalConvolutionWinograd_metal();
+const char* shader_MetalMatMul_metal();
+const char* shader_MetalDeconvolution_metal();
+const char* shader_MetalPooling_metal();
+const char* shader_MetalROIPooling_metal();
+const char* shader_MetalConvolution1x1_metal();
+const char* shader_MetalConvolutionGEMM_metal();
+const char* shader_MetalResize_metal();
+const char* shader_MetalPReLU_metal();
+const char* shader_MetalDefine_metal();
+const char* shader_MetalEltwise_metal();
